@@ -5,25 +5,30 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <!-- browser tab + Google search headline -->
-<title>Price Royalty Publishing, LLC</title>
+<title>Price Royalty Publishing, LLC — Media, AI Strategy &amp; Health-Tech Ventures</title>
 
-<meta name="description" content="Price Royalty Publishing, LLC — music publishing, composer services, and entertainment strategy. BMI-affiliated. Houston, Texas.">
+<meta name="description" content="Price Royalty Publishing, LLC — music publishing, AI &amp; media consulting, and parent company of the DenyVerify, EMRVerify, and EMTVerify health-tech ecosystem. Houston, Texas.">
 <meta property="og:title" content="Price Royalty Publishing, LLC">
-<meta property="og:description" content="Music publishing, composer services, and entertainment strategy.">
+<meta property="og:description" content="Sync, strategy, storytelling, and patent-pending health-tech ventures. Houston, Texas.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://priceroyalty.io">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23000' width='100' height='100'/><circle cx='30' cy='50' r='12' fill='%23D4A574'/><circle cx='70' cy='50' r='12' fill='%23D4A574'/><path d='M 50 30 L 50 70 M 30 50 L 70 50' stroke='%23D4A574' stroke-width='3'/></svg>">
 <style>
 :root {
   --bg: #000000;
-  --surface: #0a0a0a;
+  --surface: #0d0d0d;
+  --card: #121212;
   --accent: #D4A574;
+  --tiffany: #50FAF0;
   --text: #f2f5f4;
-  --muted: #999;
-  --rule: #222;
+  --muted: #a3a8a7;
+  --rule: #242424;
+  --border-ui: #5c5349;
+  color-scheme: dark;
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-bottom: 76px; }
 body {
   background: var(--bg);
   color: var(--text);
@@ -32,13 +37,13 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-.wrap { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+.wrap { max-width: 780px; margin: 0 auto; padding: 64px 24px 76px; }
 
 header {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: rgba(0,0,0,.9);
+  background: rgba(0,0,0,.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--rule);
   padding: 16px 0;
@@ -48,7 +53,8 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  max-width: 720px;
+  gap: 16px;
+  max-width: 780px;
   margin: 0 auto;
   padding: 0 24px;
 }
@@ -64,6 +70,13 @@ header {
 
 .brand span { color: var(--text); }
 
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  font-size: 0.92rem;
+}
+
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
@@ -73,12 +86,12 @@ h1 {
   font-weight: 600;
   line-height: 1.12;
   color: #fff;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
   letter-spacing: -0.02em;
 }
 
 .tagline {
-  font-size: 1.1rem;
+  font-size: 1.12rem;
   color: var(--accent);
   font-weight: 500;
   margin-bottom: 24px;
@@ -88,13 +101,13 @@ h1 {
 .intro {
   font-size: 1.05rem;
   color: var(--muted);
-  margin: 32px 0 48px;
-  max-width: 60ch;
+  margin: 24px 0 40px;
+  max-width: 62ch;
 }
 
 .section {
-  margin-top: 56px;
-  padding-top: 48px;
+  margin-top: 52px;
+  padding-top: 44px;
   border-top: 1px solid var(--rule);
 }
 
@@ -103,7 +116,7 @@ h1 {
   font-size: 1.5rem;
   color: #fff;
   font-weight: 600;
-  margin-bottom: 16px;
+  margin-bottom: 14px;
 }
 
 .section p {
@@ -111,11 +124,94 @@ h1 {
   color: var(--muted);
 }
 
+.eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--tiffany);
+  margin-bottom: 8px;
+}
+
+/* Health-Tech Ventures Grid */
+.ventures-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.venture-card {
+  background: var(--card);
+  border: 1px solid #233a3a;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  transition: border-color .15s ease, transform .15s ease;
+}
+
+.venture-card:hover {
+  border-color: var(--tiffany);
+  transform: translateY(-2px);
+}
+
+.venture-card.lead {
+  border-color: rgba(80, 250, 240, 0.45);
+}
+
+.venture-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--tiffany);
+  margin-bottom: 6px;
+}
+
+.venture-card h3 {
+  font-family: Georgia, serif;
+  font-size: 1.18rem;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.venture-card p {
+  font-size: 0.92rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+.venture-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--tiffany);
+  text-decoration: none;
+  margin-top: 4px;
+}
+
+.venture-link:hover {
+  text-decoration: underline;
+}
+
 .credits {
   font-size: 0.95rem;
-  line-height: 1.8;
+  line-height: 1.85;
   color: var(--muted);
   margin-top: 14px;
+}
+
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
 }
 
 .cta {
@@ -124,27 +220,185 @@ h1 {
   color: #000;
   font-weight: 700;
   text-decoration: none;
-  padding: 14px 34px;
+  padding: 13px 28px;
   border-radius: 999px;
-  margin-top: 16px;
-  font-size: 1rem;
+  font-size: 0.96rem;
+  transition: opacity .15s ease;
 }
 
-.cta:hover { opacity: 0.9; }
+.cta:hover { opacity: 0.9; text-decoration: none; }
 
+.cta-ghost {
+  display: inline-block;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-ui);
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 0.94rem;
+  transition: border-color .15s ease, color .15s ease;
+}
+
+.cta-ghost:hover, .cta-ghost:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* Footer with Netlify badge clearance */
 footer {
-  margin-top: 72px;
+  margin-top: 68px;
   padding-top: 32px;
   border-top: 1px solid var(--rule);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   color: var(--muted);
 }
 
-footer a { color: var(--accent); }
+.eco-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.eco-label {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-right: 2px;
+}
+
+.eco-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: var(--card);
+  border: 1px solid var(--border-ui);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+
+.eco-pill:hover, .eco-pill:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(212, 165, 116, 0.08);
+  text-decoration: none;
+}
+
+.eco-pill:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+  margin-top: 16px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.privacy-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 9px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  background: var(--card);
+  border: 1px solid #8a6c4c;
+  color: var(--accent);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.2;
+  transition: border-color .15s ease, background .15s ease;
+}
+
+.privacy-pill:hover, .privacy-pill:focus-visible {
+  border-color: var(--accent);
+  background: rgba(212, 165, 116, 0.12);
+}
+
+.privacy-pill:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Native <dialog> Privacy Modal */
+dialog.privacy-dialog {
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--accent);
+  border-radius: 14px;
+  max-width: 580px;
+  width: calc(100% - 32px);
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 28px;
+  margin: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.75);
+}
+
+dialog.privacy-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.modal-close {
+  background: transparent;
+  border: 1px solid var(--border-ui);
+  color: var(--text);
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  flex: none;
+}
+
+.modal-close:hover, .modal-close:focus-visible {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.modal-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+dialog.privacy-dialog h3 {
+  color: var(--accent);
+  font-size: 0.96rem;
+  margin-top: 16px;
+  margin-bottom: 4px;
+}
+
+dialog.privacy-dialog p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
 
 @media (max-width: 640px) {
+  html { scroll-padding-bottom: 92px; }
   h1 { font-size: 1.85rem; }
-  .wrap { padding: 48px 20px 72px; }
+  .wrap { padding: 48px 20px 92px; }
+  .nav-hide { display: none; }
+  dialog.privacy-dialog { padding: 22px; }
 }
 </style>
 </head>
@@ -153,45 +407,152 @@ footer a { color: var(--accent); }
 <header>
   <div class="nav">
     <a class="brand" href="/">Price<span>Royalty</span></a>
-    <a href="mailto:price@priceroyalty.io" style="font-size:0.95rem; color:var(--accent)">Get in touch</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a class="nav-hide" href="#ventures" style="color:var(--tiffany);">Health-Tech</a>
+      <a class="nav-hide" href="#credits" style="color:var(--muted);">Credits</a>
+      <a href="mailto:price@priceroyalty.io">Get in touch</a>
+    </nav>
   </div>
 </header>
 
 <main class="wrap">
   <!-- the big headline on the page -->
   <h1>Price Royalty Publishing, LLC</h1>
-  <p class="tagline">Sync, strategy, and storytelling.</p>
+  <p class="tagline">Sync, strategy, storytelling &mdash; and patent-pending health-tech.</p>
 
-  <p class="intro">Price Royalty Publishing handles composer services, rights management, and entertainment strategy for film, television, and digital media. BMI-affiliated. Based in Houston, Texas.</p>
+  <p class="intro">Price Royalty Publishing, LLC is a Houston-based creative, consulting, and technology studio. We operate across music publishing, AI and media production consulting, and our registered health-tech SaaS ventures: DenyVerify, EMRVerify, and EMTVerify.</p>
 
-  <section class="section">
-    <h2>What We Do</h2>
-    <p>Original composition and executive production for film and television. Sync licensing and music rights clearance. Artist and project development. Strategic consulting for media and entertainment clients.</p>
-    <p>We work with producers, platforms, and creators who need music that fits their vision &mdash; and the business sense to make it work.</p>
+  <section id="ventures" class="section">
+    <p class="eyebrow">Health-Tech Ecosystem &middot; 4 USPTO Provisional Filings</p>
+    <h2>Health-Tech Ventures</h2>
+    <p>Built on human-in-the-loop verification and effective-dated CMS regulatory mapping—putting patients and providers ahead of automated claim denials.</p>
+
+    <div class="ventures-grid">
+      <div class="venture-card lead">
+        <div>
+          <div class="venture-tag">Lead DBA &middot; B2B SNF</div>
+          <h3>DenyVerify</h3>
+          <p>Medicare Advantage denial defense and revenue integrity for Skilled Nursing Facilities, with mandatory clinician sign-off.</p>
+        </div>
+        <a class="venture-link" href="https://denyverify.com" target="_blank" rel="noopener">Visit denyverify.com &rarr;</a>
+      </div>
+
+      <div class="venture-card">
+        <div>
+          <div class="venture-tag">Interactive Demo &middot; CMS-0057-F</div>
+          <h3>Live SNF Audit Sandbox</h3>
+          <p>Test synthetic Medicare Advantage denial packets against CMS rules and complete the human-in-the-loop attestation gate.</p>
+        </div>
+        <a class="venture-link" href="https://denyverify.tech" target="_blank" rel="noopener">Launch denyverify.tech &rarr;</a>
+      </div>
+
+      <div class="venture-card">
+        <div>
+          <div class="venture-tag">Consumer &middot; EOB Auditor</div>
+          <h3>EMRVerify</h3>
+          <p>Patient-first medical bill and EOB auditing that flags upcoding, unbundling, and phantom charges before you overpay.</p>
+        </div>
+        <a class="venture-link" href="https://emrverify.com" target="_blank" rel="noopener">Visit emrverify.com &rarr;</a>
+      </div>
+
+      <div class="venture-card">
+        <div>
+          <div class="venture-tag">Module &middot; Ground Ambulance</div>
+          <h3>EMTVerify</h3>
+          <p>Specialized HCPCS A0-series and loaded-mileage auditing for ground ambulance bills left out of federal surprise-billing laws.</p>
+        </div>
+        <a class="venture-link" href="https://emtverify.com" target="_blank" rel="noopener">Visit emtverify.com &rarr;</a>
+      </div>
+    </div>
   </section>
 
   <section class="section">
-    <h2>Credits</h2>
+    <h2>Media, Music &amp; AI Consulting</h2>
+    <p>Original composition, voiceover, and executive production for film, television, and digital media. Sync licensing and music rights clearance (BMI &amp; ASCAP affiliated). Strategic consulting in AI workflows, video production, and storytelling.</p>
+    <p>We work with producers, platforms, and organizations that need sharp creative execution paired with the operational discipline to ship.</p>
+  </section>
+
+  <section id="credits" class="section">
+    <h2>Selected Credits</h2>
     <p class="credits">
-      HBO Max &mdash; "House of Ho" (composer)<br>
-      Original scores for independent film<br>
-      Artist management and production<br>
-      A&amp;R consulting
+      HBO Max &mdash; &ldquo;House of Ho&rdquo; Season 2 (Sync Licensing &amp; Composer)<br>
+      #1 iTunes UK Chart &mdash; &ldquo;Turn It Up&rdquo; (2022)<br>
+      100+ published music credits across film, TV, and streaming<br>
+      AI training, video production, and voiceover direction
     </p>
   </section>
 
   <section class="section">
     <h2>Get in Touch</h2>
-    <p>For licensing, composition inquiries, or consultation:</p>
-    <a class="cta" href="mailto:price@priceroyalty.io">price@priceroyalty.io</a>
-    <p style="margin-top: 24px; font-size: 0.95rem;"><strong>Founder:</strong> Jeseka Price &mdash; composer, executive producer, music publisher.</p>
+    <p>For health-tech partnerships, consulting, licensing, or composition inquiries:</p>
+    <div class="cta-row">
+      <a class="cta" href="mailto:price@priceroyalty.io">price@priceroyalty.io</a>
+      <a class="cta-ghost" href="https://price4hire.com" target="_blank" rel="noopener">Technical &amp; Creative Portfolio &rarr;</a>
+    </div>
+    <p style="margin-top: 24px; font-size: 0.95rem;"><strong>Founder &amp; Managing Member:</strong> Jeseka Price &mdash; health-tech founder, AI &amp; media consultant, composer, and music publisher.</p>
   </section>
 
   <footer>
-    <p>Price Royalty Publishing LLC &mdash; Houston, Texas &mdash; BMI Member</p>
-    <p style="margin-top: 8px;"><a href="https://emrverify.com">See also: EMRVerify</a> &mdash; AI-powered medical bill auditing.</p>
+    <p>&copy; 2026 Price Royalty Publishing, LLC &mdash; Houston, Texas &mdash; BMI &amp; ASCAP Affiliated</p>
+
+    <nav class="eco-row" aria-label="Price Royalty Ecosystem">
+      <span class="eco-label">Ecosystem</span>
+      <a class="eco-pill" href="https://denyverify.com" target="_blank" rel="noopener">DenyVerify</a>
+      <a class="eco-pill" href="https://denyverify.tech" target="_blank" rel="noopener">Live SNF Sandbox</a>
+      <a class="eco-pill" href="https://emrverify.com" target="_blank" rel="noopener">EMRVerify</a>
+      <a class="eco-pill" href="https://emtverify.com" target="_blank" rel="noopener">EMTVerify</a>
+      <a class="eco-pill" href="https://price4hire.com" target="_blank" rel="noopener">Price4Hire</a>
+    </nav>
+
+    <div class="footer-meta">
+      <span>Zero analytics or tracking cookies &middot; Business inquiries only</span>
+      <button type="button" class="privacy-pill" id="openPrivacy">Privacy Policy</button>
+    </div>
   </footer>
 </main>
 
+<!-- Click-to-Open Native Privacy Policy Modal -->
+<dialog class="privacy-dialog" id="privacyModal" aria-labelledby="privacy-title">
+  <div class="modal-head">
+    <div>
+      <p class="eyebrow" style="color:var(--accent);margin-bottom:4px;">Privacy &amp; Data Handling</p>
+      <h2 id="privacy-title" style="font-family:Georgia,serif;font-size:1.4rem;margin:0;color:#fff;">Privacy Policy</h2>
+    </div>
+    <button type="button" class="modal-close" id="closePrivacy" aria-label="Close privacy policy">&times;</button>
+  </div>
+
+  <p><strong>Effective Date:</strong> December 2026 &middot; Operated by <strong>Price Royalty Publishing, LLC</strong> (Houston, Texas).</p>
+
+  <h3>1. Zero Analytics, Pixels, or Tracking Cookies</h3>
+  <p>This website does not run Google Analytics, advertising pixels, behavioral trackers, or third-party marketing cookies.</p>
+
+  <h3>2. Voluntary Business Inquiries Only</h3>
+  <p>We do not collect personal data through web forms on this site. If you email us directly, we use your contact details strictly to respond to your inquiry and never sell, rent, or share your information with marketers or data brokers.</p>
+
+  <h3>3. Health-Tech &amp; Zero-PHI Notice</h3>
+  <p>Do not send patient records or Protected Health Information (PHI) to our general publishing email. Please visit the dedicated portals for DenyVerify, EMRVerify, or EMTVerify for health-tech data handling notices.</p>
+
+  <h3>4. Hosting &amp; Deletion Requests</h3>
+  <p>This site is delivered over HTTPS via Netlify. To request deletion of any business correspondence, email <a href="mailto:price@priceroyalty.io">price@priceroyalty.io</a>.</p>
+</dialog>
+
+<script>
+(function () {
+  var openBtn = document.getElementById('openPrivacy');
+  var closeBtn = document.getElementById('closePrivacy');
+  var modal = document.getElementById('privacyModal');
+  if (openBtn && closeBtn && modal && typeof modal.showModal === 'function') {
+    openBtn.addEventListener('click', function () { modal.showModal(); });
+    closeBtn.addEventListener('click', function () { modal.close(); });
+    modal.addEventListener('close', function () { openBtn.focus(); });
+    modal.addEventListener('click', function (e) {
+      if (e.target !== modal) return;
+      var rect = modal.getBoundingClientRect();
+      var outside = e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom;
+      if (outside) modal.close();
+    });
+  }
+})();
+</script>
 </body>
 </html>
